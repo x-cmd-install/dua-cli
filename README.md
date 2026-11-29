@@ -14,11 +14,11 @@ x install dua-cli
 
 ## Code insight
 
-Total: **30,550** lines of code across **74** files in the top 5 languages.
+Total: **32,362** lines of code across **74** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 29,915 | 269 | 2,254 | 63 |
+| Rust | 31,727 | 288 | 2,330 | 63 |
 | Sh | 438 | 13 | 63 | 7 |
 | Toml | 155 | 3 | 26 | 2 |
 | Makefile | 37 | 2 | 19 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,511 · **Forks**: 187 · **Open issues**: 190 · **Contributors**: 78
+- **Stars**: 6,514 · **Forks**: 189 · **Open issues**: 190 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 127 · **Merged PRs**: 194 · **Open PRs**: 2 · **Closed issues**: 190 · **Open issues**: 0 · **Commits**: 1370
+- **Releases**: 127 · **Merged PRs**: 195 · **Open PRs**: 1 · **Closed issues**: 190 · **Open issues**: 0 · **Commits**: 1376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 6 | 11 | 2 | 5 | 0 | 30 |
-| last60d | 2026-09-29 | 11 | 16 | 2 | 8 | 0 | 49 |
-| 90d | 2026-08-30 | 16 | 32 | 2 | 13 | 0 | 74 |
-| last180d | 2026-06-01 | 36 | 77 | 2 | 21 | 0 | 205 |
-| 360d | 2025-12-03 | 38 | 86 | 2 | 32 | 0 | 221 |
-| last720d | 2024-12-08 | 44 | 98 | 2 | 49 | 0 | 355 |
+| 30d | 2026-10-30 | 6 | 11 | 1 | 5 | 0 | 35 |
+| last60d | 2026-09-30 | 11 | 17 | 1 | 8 | 0 | 54 |
+| 90d | 2026-08-31 | 14 | 32 | 1 | 13 | 0 | 79 |
+| last180d | 2026-06-02 | 36 | 78 | 1 | 21 | 0 | 210 |
+| 360d | 2025-12-04 | 38 | 87 | 1 | 32 | 0 | 226 |
+| last720d | 2024-12-09 | 44 | 99 | 1 | 49 | 0 | 361 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:13:33Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:55:56Z._
