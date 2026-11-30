@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,514 · **Forks**: 189 · **Open issues**: 190 · **Contributors**: 78
+- **Stars**: 6,517 · **Forks**: 189 · **Open issues**: 190 · **Contributors**: 78
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 6 | 11 | 1 | 5 | 0 | 35 |
-| last60d | 2026-09-30 | 11 | 17 | 1 | 8 | 0 | 54 |
-| 90d | 2026-08-31 | 14 | 32 | 1 | 13 | 0 | 79 |
-| last180d | 2026-06-02 | 36 | 78 | 1 | 21 | 0 | 210 |
-| 360d | 2025-12-04 | 38 | 87 | 1 | 32 | 0 | 226 |
-| last720d | 2024-12-09 | 44 | 99 | 1 | 49 | 0 | 361 |
+| 30d | 2026-10-31 | 6 | 11 | 1 | 5 | 0 | 21 |
+| last60d | 2026-10-01 | 10 | 17 | 1 | 8 | 0 | 48 |
+| 90d | 2026-09-01 | 14 | 32 | 1 | 13 | 0 | 67 |
+| last180d | 2026-06-03 | 36 | 77 | 1 | 21 | 0 | 209 |
+| 360d | 2025-12-05 | 38 | 87 | 1 | 32 | 0 | 226 |
+| last720d | 2024-12-10 | 44 | 99 | 1 | 49 | 0 | 361 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:55:56Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:09:09Z._
