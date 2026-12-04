@@ -42,42 +42,42 @@ x install dua-cli
 
 ## 发布
 
-- **最新版本**: `v3.0.3` (2026-11-12)
-- **最近提交**: 2026-11-28
+- **最新版本**: `v3.1.0` (2026-12-03)
+- **最近提交**: 2026-12-03
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 6,545 · **Fork**: 190 · **开放 issue**: 190 · **贡献者**: 78
+- **Star**: 6,567 · **Fork**: 192 · **开放 issue**: 190 · **贡献者**: 78
 
 ## 累计统计
 
-- **发布数**: 127 · **已合并 PR**: 195 · **开放 PR**: 1 · **已关闭 issue**: 190 · **开放 issue**: 0 · **提交数**: 1376
+- **发布数**: 128 · **已合并 PR**: 195 · **开放 PR**: 3 · **已关闭 issue**: 190 · **开放 issue**: 0 · **提交数**: 1379
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 3 | 8 | 1 | 2 | 0 | 21 |
-| last60d | 2026-10-04 | 10 | 16 | 1 | 8 | 0 | 48 |
-| 90d | 2026-09-04 | 14 | 29 | 1 | 12 | 0 | 67 |
-| last180d | 2026-06-06 | 36 | 77 | 1 | 21 | 0 | 209 |
-| 360d | 2025-12-08 | 38 | 87 | 1 | 32 | 0 | 226 |
-| last720d | 2024-12-13 | 44 | 98 | 1 | 48 | 0 | 361 |
+| 30d | 2026-11-04 | 4 | 8 | 3 | 2 | 0 | 24 |
+| last60d | 2026-10-05 | 11 | 16 | 3 | 8 | 0 | 51 |
+| 90d | 2026-09-05 | 15 | 28 | 3 | 12 | 0 | 70 |
+| last180d | 2026-06-07 | 37 | 77 | 3 | 20 | 0 | 212 |
+| 360d | 2025-12-09 | 39 | 87 | 3 | 32 | 0 | 229 |
+| last720d | 2024-12-14 | 45 | 98 | 3 | 48 | 0 | 361 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dua-v3.0.3-aarch64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-aarch64-apple-darwin.tar.gz) | 2.0 MiB | `native/darwin/arm64` |
-| [dua-v3.0.3-aarch64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-aarch64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/arm64` |
-| [dua-v3.0.3-aarch64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-aarch64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/arm64/musl` |
-| [dua-v3.0.3-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-arm-unknown-linux-gnueabihf.tar.gz) | 2.2 MiB | `native/linux/arm/glibc` |
-| [dua-v3.0.3-i686-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-i686-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
-| [dua-v3.0.3-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-riscv64gc-unknown-linux-gnu.tar.gz) | 2.3 MiB | `native/linux/riscv64/glibc` |
-| [dua-v3.0.3-x86_64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-x86_64-apple-darwin.tar.gz) | 2.2 MiB | `native/darwin/x64` |
-| [dua-v3.0.3-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-x86_64-pc-windows-msvc.zip) | 2.0 MiB | `native/win/x64` |
-| [dua-v3.0.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.0.3/dua-v3.0.3-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
+| [dua-v3.1.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-aarch64-apple-darwin.tar.gz) | 2.0 MiB | `native/darwin/arm64` |
+| [dua-v3.1.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-aarch64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/arm64` |
+| [dua-v3.1.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-aarch64-unknown-linux-musl.tar.gz) | 2.3 MiB | `native/linux/arm64/musl` |
+| [dua-v3.1.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-arm-unknown-linux-gnueabihf.tar.gz) | 2.3 MiB | `native/linux/arm/glibc` |
+| [dua-v3.1.0-i686-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-i686-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
+| [dua-v3.1.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-riscv64gc-unknown-linux-gnu.tar.gz) | 2.3 MiB | `native/linux/riscv64/glibc` |
+| [dua-v3.1.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-x86_64-apple-darwin.tar.gz) | 2.2 MiB | `native/darwin/x64` |
+| [dua-v3.1.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
+| [dua-v3.1.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.0/dua-v3.1.0-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -88,4 +88,4 @@ dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261203.yml` · 2026-12-03T00:18:27Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:27:53Z._
