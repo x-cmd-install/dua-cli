@@ -14,23 +14,23 @@ x install dua-cli
 
 ## Code insight
 
-Total: **32,554** lines of code across **74** files in the top 5 languages.
+Total: **32,919** lines of code across **74** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 31,919 | 293 | 2,343 | 63 |
+| Rust | 32,283 | 292 | 2,361 | 63 |
 | Sh | 438 | 13 | 63 | 7 |
-| Toml | 155 | 3 | 26 | 2 |
+| Toml | 156 | 3 | 26 | 2 |
 | Makefile | 37 | 2 | 19 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **3.5 / 10**
+Overall score: **3.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 2/12 approved changesets -- score normalized to 1
+- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.1` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-07
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 6,601 · **Forks**: 195 · **Open issues**: 191 · **Contributors**: 80
+- **Stars**: 6,639 · **Forks**: 197 · **Open issues**: 193 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 197 · **Open PRs**: 2 · **Closed issues**: 190 · **Open issues**: 1 · **Commits**: 1386
+- **Releases**: 129 · **Merged PRs**: 201 · **Open PRs**: 1 · **Closed issues**: 193 · **Open issues**: 0 · **Commits**: 1397
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 5 | 10 | 2 | 2 | 1 | 0 |
-| last60d | 2026-10-07 | 12 | 18 | 2 | 8 | 1 | 0 |
-| 90d | 2026-09-07 | 16 | 29 | 2 | 12 | 1 | 0 |
-| last180d | 2026-06-09 | 38 | 79 | 2 | 20 | 1 | 0 |
-| 360d | 2025-12-11 | 40 | 89 | 2 | 32 | 1 | 0 |
-| last720d | 2024-12-16 | 46 | 100 | 2 | 48 | 1 | 368 |
+| 30d | 2026-11-08 | 5 | 14 | 1 | 5 | 0 | 27 |
+| last60d | 2026-10-09 | 12 | 22 | 1 | 11 | 0 | 59 |
+| 90d | 2026-09-09 | 15 | 31 | 1 | 15 | 0 | 72 |
+| last180d | 2026-06-11 | 38 | 83 | 1 | 23 | 0 | 224 |
+| 360d | 2025-12-13 | 40 | 93 | 1 | 35 | 0 | 241 |
+| last720d | 2024-12-18 | 46 | 104 | 1 | 51 | 0 | 379 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:38:32Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:19:23Z._
