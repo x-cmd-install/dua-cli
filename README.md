@@ -14,11 +14,11 @@ x install dua-cli
 
 ## Code insight
 
-Total: **32,919** lines of code across **74** files in the top 5 languages.
+Total: **33,072** lines of code across **74** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 32,283 | 292 | 2,361 | 63 |
+| Rust | 32,436 | 297 | 2,375 | 63 |
 | Sh | 438 | 13 | 63 | 7 |
 | Toml | 156 | 3 | 26 | 2 |
 | Makefile | 37 | 2 | 19 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.1` (2026-12-04)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-09
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 6,639 · **Forks**: 197 · **Open issues**: 193 · **Contributors**: 81
+- **Stars**: 6,652 · **Forks**: 198 · **Open issues**: 194 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 201 · **Open PRs**: 1 · **Closed issues**: 193 · **Open issues**: 0 · **Commits**: 1397
+- **Releases**: 129 · **Merged PRs**: 203 · **Open PRs**: 1 · **Closed issues**: 194 · **Open issues**: 0 · **Commits**: 1403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 5 | 14 | 1 | 5 | 0 | 27 |
-| last60d | 2026-10-09 | 12 | 22 | 1 | 11 | 0 | 59 |
-| 90d | 2026-09-09 | 15 | 31 | 1 | 15 | 0 | 72 |
-| last180d | 2026-06-11 | 38 | 83 | 1 | 23 | 0 | 224 |
-| 360d | 2025-12-13 | 40 | 93 | 1 | 35 | 0 | 241 |
-| last720d | 2024-12-18 | 46 | 104 | 1 | 51 | 0 | 379 |
+| 30d | 2026-11-09 | 5 | 15 | 1 | 5 | 0 | 31 |
+| last60d | 2026-10-10 | 12 | 24 | 1 | 12 | 0 | 63 |
+| 90d | 2026-09-10 | 15 | 32 | 1 | 16 | 0 | 76 |
+| last180d | 2026-06-12 | 38 | 85 | 1 | 24 | 0 | 228 |
+| 360d | 2025-12-14 | 40 | 95 | 1 | 36 | 0 | 245 |
+| last720d | 2024-12-19 | 46 | 106 | 1 | 52 | 0 | 385 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:19:23Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:00:10Z._
