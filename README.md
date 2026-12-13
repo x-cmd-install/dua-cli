@@ -14,13 +14,13 @@ x install dua-cli
 
 ## Code insight
 
-Total: **33,072** lines of code across **74** files in the top 5 languages.
+Total: **34,502** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 32,436 | 297 | 2,375 | 63 |
+| Rust | 33,842 | 334 | 2,507 | 71 |
 | Sh | 438 | 13 | 63 | 7 |
-| Toml | 156 | 3 | 26 | 2 |
+| Toml | 180 | 3 | 30 | 3 |
 | Makefile | 37 | 2 | 19 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.1.1` (2026-12-04)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-13
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 6,657 · **Forks**: 199 · **Open issues**: 194 · **Contributors**: 81
+- **Stars**: 6,663 · **Forks**: 200 · **Open issues**: 194 · **Contributors**: 81
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 203 · **Open PRs**: 3 · **Closed issues**: 194 · **Open issues**: 0 · **Commits**: 1403
+- **Releases**: 129 · **Merged PRs**: 205 · **Open PRs**: 1 · **Closed issues**: 194 · **Open issues**: 0 · **Commits**: 1410
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 13 | 3 | 4 | 0 | 31 |
-| last60d | 2026-10-13 | 12 | 23 | 3 | 12 | 0 | 63 |
-| 90d | 2026-09-13 | 13 | 30 | 3 | 15 | 0 | 76 |
-| last180d | 2026-06-15 | 38 | 85 | 3 | 24 | 0 | 228 |
-| 360d | 2025-12-17 | 40 | 95 | 3 | 36 | 0 | 245 |
-| last720d | 2024-12-22 | 46 | 106 | 3 | 52 | 0 | 385 |
+| 30d | 2026-11-13 | 2 | 15 | 1 | 4 | 0 | 35 |
+| last60d | 2026-10-14 | 11 | 25 | 1 | 12 | 0 | 62 |
+| 90d | 2026-09-14 | 13 | 32 | 1 | 15 | 0 | 81 |
+| last180d | 2026-06-16 | 38 | 85 | 1 | 24 | 0 | 214 |
+| 360d | 2025-12-18 | 40 | 97 | 1 | 36 | 0 | 250 |
+| last720d | 2024-12-23 | 46 | 108 | 1 | 52 | 0 | 392 |
 
 ## Release assets
 
@@ -79,21 +79,6 @@ Lowest-scoring checks:
 | [dua-v3.1.1-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
 | [dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **91** distros on [repology.org](https://repology.org/project/dua-cli). **17** are ✅ on the latest upstream release, **65** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.34.0` | ⚠️ outdated |
-| Debian 14 | `2.34.0` | ⚠️ outdated |
-| Arch | `3.1.1` | ✅ latest |
-| Homebrew | `3.1.1` | ✅ latest |
-| Fedora rawhide | `2.38.1` | ⚠️ outdated |
-| Nix unstable | `3.1.1` | ✅ latest |
-| Void | `3.1.1` | ✅ latest |
-| Alpine edge | `3.0.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dua-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -103,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:17:40Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:54:19Z._

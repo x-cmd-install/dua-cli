@@ -14,13 +14,13 @@ x install dua-cli
 
 ## 代码洞察
 
-合计: **33,072** 行代码（覆盖前 5 种语言、共 **74** 个文件）。
+合计: **34,502** 行代码（覆盖前 5 种语言、共 **83** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 32,436 | 297 | 2,375 | 63 |
+| Rust | 33,842 | 334 | 2,507 | 71 |
 | Sh | 438 | 13 | 63 | 7 |
-| Toml | 156 | 3 | 26 | 2 |
+| Toml | 180 | 3 | 30 | 3 |
 | Makefile | 37 | 2 | 19 | 1 |
 | Dockerfile | 5 | 0 | 3 | 1 |
 
@@ -43,27 +43,27 @@ x install dua-cli
 ## 发布
 
 - **最新版本**: `v3.1.1` (2026-12-04)
-- **最近提交**: 2026-12-09
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 6,657 · **Fork**: 199 · **开放 issue**: 194 · **贡献者**: 81
+- **Star**: 6,663 · **Fork**: 200 · **开放 issue**: 194 · **贡献者**: 81
 
 ## 累计统计
 
-- **发布数**: 129 · **已合并 PR**: 203 · **开放 PR**: 3 · **已关闭 issue**: 194 · **开放 issue**: 0 · **提交数**: 1403
+- **发布数**: 129 · **已合并 PR**: 205 · **开放 PR**: 1 · **已关闭 issue**: 194 · **开放 issue**: 0 · **提交数**: 1410
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 4 | 13 | 3 | 4 | 0 | 31 |
-| last60d | 2026-10-13 | 12 | 23 | 3 | 12 | 0 | 63 |
-| 90d | 2026-09-13 | 13 | 30 | 3 | 15 | 0 | 76 |
-| last180d | 2026-06-15 | 38 | 85 | 3 | 24 | 0 | 228 |
-| 360d | 2025-12-17 | 40 | 95 | 3 | 36 | 0 | 245 |
-| last720d | 2024-12-22 | 46 | 106 | 3 | 52 | 0 | 385 |
+| 30d | 2026-11-13 | 2 | 15 | 1 | 4 | 0 | 35 |
+| last60d | 2026-10-14 | 11 | 25 | 1 | 12 | 0 | 62 |
+| 90d | 2026-09-14 | 13 | 32 | 1 | 15 | 0 | 81 |
+| last180d | 2026-06-16 | 38 | 85 | 1 | 24 | 0 | 214 |
+| 360d | 2025-12-18 | 40 | 97 | 1 | 36 | 0 | 250 |
+| last720d | 2024-12-23 | 46 | 108 | 1 | 52 | 0 | 392 |
 
 ## Release 资产
 
@@ -79,21 +79,6 @@ x install dua-cli
 | [dua-v3.1.1-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
 | [dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dua-cli) 上共有 **91** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**65** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.34.0` | ⚠️ outdated |
-| Debian 14 | `2.34.0` | ⚠️ outdated |
-| Arch | `3.1.1` | ✅ latest |
-| Homebrew | `3.1.1` | ✅ latest |
-| Fedora rawhide | `2.38.1` | ⚠️ outdated |
-| Nix unstable | `3.1.1` | ✅ latest |
-| Void | `3.1.1` | ✅ latest |
-| Alpine edge | `3.0.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dua-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +88,4 @@ dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:17:40Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:54:19Z._
