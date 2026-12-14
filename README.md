@@ -14,11 +14,11 @@ x install dua-cli
 
 ## Code insight
 
-Total: **34,502** lines of code across **83** files in the top 5 languages.
+Total: **34,508** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 33,842 | 334 | 2,507 | 71 |
+| Rust | 33,848 | 335 | 2,508 | 71 |
 | Sh | 438 | 13 | 63 | 7 |
 | Toml | 180 | 3 | 30 | 3 |
 | Makefile | 37 | 2 | 19 | 1 |
@@ -26,11 +26,11 @@ Total: **34,502** lines of code across **83** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.7 / 10**
+Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
+- **Code-Review** (2/10) — Found 4/14 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -42,42 +42,42 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.1.1` (2026-12-04)
-- **Last commit**: 2026-12-13
+- **Latest**: `v3.2.0` (2026-12-13)
+- **Last commit**: 2026-12-14
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 6,663 · **Forks**: 200 · **Open issues**: 194 · **Contributors**: 81
+- **Stars**: 6,668 · **Forks**: 201 · **Open issues**: 194 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 129 · **Merged PRs**: 205 · **Open PRs**: 1 · **Closed issues**: 194 · **Open issues**: 0 · **Commits**: 1410
+- **Releases**: 130 · **Merged PRs**: 207 · **Open PRs**: 1 · **Closed issues**: 194 · **Open issues**: 0 · **Commits**: 1417
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 15 | 1 | 4 | 0 | 35 |
-| last60d | 2026-10-14 | 11 | 25 | 1 | 12 | 0 | 62 |
-| 90d | 2026-09-14 | 13 | 32 | 1 | 15 | 0 | 81 |
-| last180d | 2026-06-16 | 38 | 85 | 1 | 24 | 0 | 214 |
-| 360d | 2025-12-18 | 40 | 97 | 1 | 36 | 0 | 250 |
-| last720d | 2024-12-23 | 46 | 108 | 1 | 52 | 0 | 392 |
+| 30d | 2026-11-14 | 3 | 17 | 1 | 4 | 0 | 40 |
+| last60d | 2026-10-15 | 12 | 27 | 1 | 11 | 0 | 67 |
+| 90d | 2026-09-15 | 14 | 34 | 1 | 15 | 0 | 86 |
+| last180d | 2026-06-17 | 38 | 86 | 1 | 24 | 0 | 219 |
+| 360d | 2025-12-19 | 41 | 99 | 1 | 36 | 0 | 255 |
+| last720d | 2024-12-24 | 47 | 110 | 1 | 52 | 0 | 399 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dua-v3.1.1-aarch64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-aarch64-apple-darwin.tar.gz) | 2.0 MiB | `native/darwin/arm64` |
-| [dua-v3.1.1-aarch64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-aarch64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/arm64` |
-| [dua-v3.1.1-aarch64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-aarch64-unknown-linux-musl.tar.gz) | 2.3 MiB | `native/linux/arm64/musl` |
-| [dua-v3.1.1-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-arm-unknown-linux-gnueabihf.tar.gz) | 2.3 MiB | `native/linux/arm/glibc` |
-| [dua-v3.1.1-i686-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-i686-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
-| [dua-v3.1.1-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-riscv64gc-unknown-linux-gnu.tar.gz) | 2.4 MiB | `native/linux/riscv64/glibc` |
-| [dua-v3.1.1-x86_64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-apple-darwin.tar.gz) | 2.2 MiB | `native/darwin/x64` |
-| [dua-v3.1.1-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
-| [dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.1.1/dua-v3.1.1-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
+| [dua-v3.2.0-aarch64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-apple-darwin.tar.gz) | 2.0 MiB | `native/darwin/arm64` |
+| [dua-v3.2.0-aarch64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/arm64` |
+| [dua-v3.2.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-unknown-linux-musl.tar.gz) | 2.2 MiB | `native/linux/arm64/musl` |
+| [dua-v3.2.0-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-arm-unknown-linux-gnueabihf.tar.gz) | 2.2 MiB | `native/linux/arm/glibc` |
+| [dua-v3.2.0-i686-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-i686-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
+| [dua-v3.2.0-riscv64gc-unknown-linux-gnu.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-riscv64gc-unknown-linux-gnu.tar.gz) | 2.3 MiB | `native/linux/riscv64/glibc` |
+| [dua-v3.2.0-x86_64-apple-darwin.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-apple-darwin.tar.gz) | 2.2 MiB | `native/darwin/x64` |
+| [dua-v3.2.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
+| [dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:54:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:19Z._
