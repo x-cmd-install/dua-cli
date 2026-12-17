@@ -48,7 +48,7 @@ x install dua-cli
 
 ## 流行度
 
-- **Star**: 6,583 · **Fork**: 201 · **开放 issue**: 194 · **贡献者**: 82
+- **Star**: 6,586 · **Fork**: 201 · **开放 issue**: 194 · **贡献者**: 82
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install dua-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 16 | 0 | 4 | 0 | 40 |
-| last60d | 2026-10-17 | 10 | 26 | 1 | 11 | 0 | 67 |
-| 90d | 2026-09-17 | 14 | 34 | 1 | 15 | 0 | 86 |
-| last180d | 2026-06-19 | 37 | 86 | 1 | 24 | 0 | 219 |
-| 360d | 2025-12-21 | 41 | 99 | 1 | 36 | 0 | 255 |
-| last720d | 2024-12-26 | 47 | 110 | 1 | 51 | 0 | 399 |
+| 30d | 2026-11-17 | 3 | 16 | 0 | 4 | 0 | 40 |
+| last60d | 2026-10-18 | 10 | 26 | 1 | 11 | 0 | 67 |
+| 90d | 2026-09-18 | 14 | 34 | 1 | 15 | 0 | 86 |
+| last180d | 2026-06-20 | 37 | 86 | 1 | 24 | 0 | 219 |
+| 360d | 2025-12-22 | 41 | 99 | 1 | 36 | 0 | 255 |
+| last720d | 2024-12-27 | 47 | 110 | 1 | 51 | 0 | 399 |
 
 ## Release 资产
 
@@ -81,7 +81,7 @@ x install dua-cli
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/dua-cli) 上共有 **91** 个发行版报告此项目。**14** 个 ✅ 已是最新上游版本，**68** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/dua-cli) 上共有 **91** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**64** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -90,7 +90,7 @@ x install dua-cli
 | Arch | `3.2.0` | ✅ latest |
 | Homebrew | `3.2.0` | ✅ latest |
 | Fedora rawhide | `2.38.1` | ⚠️ outdated |
-| Nix unstable | `3.1.1` | ⚠️ outdated |
+| Nix unstable | `3.2.0` | ✅ latest |
 | Void | `3.1.1` | ⚠️ outdated |
 | Alpine edge | `3.0.3` | ⚠️ outdated |
 
@@ -103,4 +103,4 @@ dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T12:08:38Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T07:54:35Z._

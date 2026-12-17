@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,583 · **Forks**: 201 · **Open issues**: 194 · **Contributors**: 82
+- **Stars**: 6,586 · **Forks**: 201 · **Open issues**: 194 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 3 | 16 | 0 | 4 | 0 | 40 |
-| last60d | 2026-10-17 | 10 | 26 | 1 | 11 | 0 | 67 |
-| 90d | 2026-09-17 | 14 | 34 | 1 | 15 | 0 | 86 |
-| last180d | 2026-06-19 | 37 | 86 | 1 | 24 | 0 | 219 |
-| 360d | 2025-12-21 | 41 | 99 | 1 | 36 | 0 | 255 |
-| last720d | 2024-12-26 | 47 | 110 | 1 | 51 | 0 | 399 |
+| 30d | 2026-11-17 | 3 | 16 | 0 | 4 | 0 | 40 |
+| last60d | 2026-10-18 | 10 | 26 | 1 | 11 | 0 | 67 |
+| 90d | 2026-09-18 | 14 | 34 | 1 | 15 | 0 | 86 |
+| last180d | 2026-06-20 | 37 | 86 | 1 | 24 | 0 | 219 |
+| 360d | 2025-12-22 | 41 | 99 | 1 | 36 | 0 | 255 |
+| last720d | 2024-12-27 | 47 | 110 | 1 | 51 | 0 | 399 |
 
 ## Release assets
 
@@ -81,7 +81,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **91** distros on [repology.org](https://repology.org/project/dua-cli). **14** are ✅ on the latest upstream release, **68** are ⚠️ on an older version.
+Reported by **91** distros on [repology.org](https://repology.org/project/dua-cli). **18** are ✅ on the latest upstream release, **64** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -90,7 +90,7 @@ Reported by **91** distros on [repology.org](https://repology.org/project/dua-cl
 | Arch | `3.2.0` | ✅ latest |
 | Homebrew | `3.2.0` | ✅ latest |
 | Fedora rawhide | `2.38.1` | ⚠️ outdated |
-| Nix unstable | `3.1.1` | ⚠️ outdated |
+| Nix unstable | `3.2.0` | ✅ latest |
 | Void | `3.1.1` | ⚠️ outdated |
 | Alpine edge | `3.0.3` | ⚠️ outdated |
 
@@ -103,4 +103,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:08:38Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:54:35Z._
