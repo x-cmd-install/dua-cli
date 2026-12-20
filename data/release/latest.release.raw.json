@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2132322,
       "digest": "sha256:a3ec2effc788733bb97c544f64278089bc6fc7ae29d025f9b6f93bf6967539f1",
-      "download_count": 243,
+      "download_count": 284,
       "created_at": "2026-12-13T15:43:15Z",
       "updated_at": "2026-12-13T15:43:16Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2177618,
       "digest": "sha256:8885716b97f29f14438cff1c987731258b4031611acd2274ccc160fdad197df0",
-      "download_count": 49,
+      "download_count": 61,
       "created_at": "2026-12-13T15:43:34Z",
       "updated_at": "2026-12-13T15:43:35Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-pc-windows-msvc.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2340534,
       "digest": "sha256:ccbfca9a77b35193a4bbcec2c3dfc372aec4435c207b044a2061d4e5675fa42c",
-      "download_count": 180,
+      "download_count": 217,
       "created_at": "2026-12-13T15:43:30Z",
       "updated_at": "2026-12-13T15:43:31Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2352597,
       "digest": "sha256:2434bcad1ece7d9e18d46b32ca72c18e3232d13a93d429a077ae096dbd946931",
-      "download_count": 31,
+      "download_count": 38,
       "created_at": "2026-12-13T15:43:31Z",
       "updated_at": "2026-12-13T15:43:32Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-arm-unknown-linux-gnueabihf.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2177583,
       "digest": "sha256:3af9a1ebbd1bd593835aeb3bd37e481e115b7076177e2414291e38928993a729",
-      "download_count": 55,
+      "download_count": 65,
       "created_at": "2026-12-13T15:42:58Z",
       "updated_at": "2026-12-13T15:42:58Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-i686-pc-windows-msvc.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2443651,
       "digest": "sha256:028757786dbdcf3b012f8692bf78ecaab1e4897f90eaf0227dc18c4d87c9ed11",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-13T15:43:11Z",
       "updated_at": "2026-12-13T15:43:12Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-riscv64gc-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2316880,
       "digest": "sha256:e8b5aaa08d4984eb19ac63ee4258389f2d6d00f4e32bb43751ffa48a9779a710",
-      "download_count": 94,
+      "download_count": 109,
       "created_at": "2026-12-13T15:47:47Z",
       "updated_at": "2026-12-13T15:47:48Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-apple-darwin.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2177605,
       "digest": "sha256:08db5438aafa1fff8cf73eaf67cfb89ce4a164d3b7d0e8357dccd57489bf65db",
-      "download_count": 715,
+      "download_count": 807,
       "created_at": "2026-12-13T15:44:16Z",
       "updated_at": "2026-12-13T15:44:16Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 2509962,
       "digest": "sha256:063fc6dc41db74008445b79e4fe907afb6cbd93c2e00d5df987c8ae03d621398",
-      "download_count": 1191,
+      "download_count": 1490,
       "created_at": "2026-12-13T15:41:56Z",
       "updated_at": "2026-12-13T15:41:56Z",
       "browser_download_url": "https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz"
