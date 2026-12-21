@@ -30,7 +30,7 @@ Overall score: **3.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 4/14 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 3/13 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,600 · **Forks**: 202 · **Open issues**: 194 · **Contributors**: 82
+- **Stars**: 6,603 · **Forks**: 202 · **Open issues**: 194 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 16 | 0 | 4 | 0 | 40 |
-| last60d | 2026-10-21 | 10 | 26 | 1 | 11 | 0 | 67 |
-| 90d | 2026-09-21 | 14 | 34 | 1 | 15 | 0 | 86 |
-| last180d | 2026-06-23 | 36 | 84 | 1 | 24 | 0 | 219 |
-| 360d | 2025-12-25 | 41 | 99 | 1 | 36 | 0 | 255 |
-| last720d | 2024-12-30 | 47 | 110 | 1 | 51 | 0 | 399 |
+| 30d | 2026-11-21 | 3 | 16 | 0 | 4 | 0 | 37 |
+| last60d | 2026-10-22 | 10 | 26 | 1 | 11 | 0 | 64 |
+| 90d | 2026-09-22 | 14 | 33 | 1 | 15 | 0 | 84 |
+| last180d | 2026-06-24 | 36 | 84 | 1 | 24 | 0 | 215 |
+| 360d | 2025-12-26 | 41 | 99 | 1 | 36 | 0 | 255 |
+| last720d | 2024-12-31 | 47 | 110 | 1 | 51 | 0 | 399 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:25:52Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:58:53Z._
