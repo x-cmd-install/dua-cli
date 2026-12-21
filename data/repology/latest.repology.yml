@@ -1,3 +1,14 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: dua-cli
+  binname: dua-cli
+  visiblename: dua-cli
+  version: 3.2.0
+  origversion: 3.2.0-1
+  status: newest
+  summary: A tool to conveniently learn about the disk usage of directories, fast!
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: dua-cli
   visiblename: dua-cli
@@ -111,22 +122,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-- repo: debian_14
-  subrepo: forky/main
-  srcname: dua-cli
-  binnames:
-    - librust-dua-cli-dev
-    - dua-cli
-  visiblename: dua-cli
-  version: 2.34.0
-  origversion: 2.34.0-3
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - luizgngeorg@gmail.com
-    - nilsonfsilva@hotmail.com
-  categories:
-    - utils
 - repo: alpine_3_23
   subrepo: community
   srcname: dua
@@ -268,6 +263,18 @@
   summary: Bash completions for dua
   maintainers:
     - michal@polanski.me
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: dua
+  visiblename: dua
+  version: 2.29.0
+  origversion: null
+  status: outdated
+  summary: A tool to conveniently learn about the disk usage of directories
+  maintainers:
+    - figsoda@pm.me
+    - killercup@gmail.com
   licenses:
     - MIT
 - repo: alpine_edge
@@ -433,6 +440,22 @@
   summary: View disk space usage and delete unwanted data, fast.
   maintainers:
     - tbier@posteo.de
+- repo: debian_14
+  subrepo: forky/main
+  srcname: dua-cli
+  binnames:
+    - librust-dua-cli-dev
+    - dua-cli
+  visiblename: dua-cli
+  version: 2.34.0
+  origversion: 2.34.0-3
+  status: outdated
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - luizgngeorg@gmail.com
+    - nilsonfsilva@hotmail.com
+  categories:
+    - utils
 - repo: debian_unstable
   subrepo: sid/main
   srcname: dua-cli
@@ -517,6 +540,26 @@
     - MIT
   categories:
     - Unspecified
+- repo: msys2_clang64
+  srcname: mingw-w64-dua-cli
+  binname: mingw-w64-clang-x86_64-dua-cli
+  visiblename: mingw-w64-clang-x86_64-dua-cli
+  version: 3.2.0
+  origversion: 3.2.0-1
+  status: newest
+  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
+  licenses:
+    - spdx:MIT
+- repo: msys2_clangarm64
+  srcname: mingw-w64-dua-cli
+  binname: mingw-w64-clang-aarch64-dua-cli
+  visiblename: mingw-w64-clang-aarch64-dua-cli
+  version: 3.2.0
+  origversion: 3.2.0-1
+  status: newest
+  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
+  licenses:
+    - spdx:MIT
 - repo: fedora_40
   subrepo: updates
   srcname: rust-dua-cli
@@ -545,46 +588,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: rust-dua-cli
-  binnames:
-    - dua-cli
-    - rust-dua-cli-devel
-    - rust-dua-cli+default-devel
-    - rust-dua-cli+crosstermion-devel
-    - rust-dua-cli+open-devel
-    - rust-dua-cli+trash-devel
-    - rust-dua-cli+trash-move-devel
-    - rust-dua-cli+tui-devel
-    - rust-dua-cli+tui-crossplatform-devel
-    - rust-dua-cli+tui-react-devel
-    - rust-dua-cli+unicode-segmentation-devel
-    - rust-dua-cli+unicode-width-devel
-    - rust-dua-cli-debuginfo
-    - rust-dua-cli-debugsource
-  visiblename: rust-dua-cli
-  version: 2.30.1
-  origversion: 2.30.1-3.fc41
-  status: outdated
-  summary: Tool to conveniently learn about the disk usage of directories
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: nix_stable_25_05
-  srcname: dua
-  visiblename: dua
-  version: 2.32.0
-  origversion: null
-  status: outdated
-  summary: Tool to conveniently learn about the disk usage of directories
-  maintainers:
-    - figsoda@pm.me
-    - killercup@gmail.com
-    - defelo@github
-  licenses:
-    - MIT
-- repo: fedora_41
   subrepo: release
   srcname: rust-dua-cli
   binnames:
@@ -606,6 +609,33 @@
   version: 2.29.2
   origversion: 2.29.2-1.fc41
   status: legacy
+  summary: Tool to conveniently learn about the disk usage of directories
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: rust-dua-cli
+  binnames:
+    - dua-cli
+    - rust-dua-cli-devel
+    - rust-dua-cli+default-devel
+    - rust-dua-cli+crosstermion-devel
+    - rust-dua-cli+open-devel
+    - rust-dua-cli+trash-devel
+    - rust-dua-cli+trash-move-devel
+    - rust-dua-cli+tui-devel
+    - rust-dua-cli+tui-crossplatform-devel
+    - rust-dua-cli+tui-react-devel
+    - rust-dua-cli+unicode-segmentation-devel
+    - rust-dua-cli+unicode-width-devel
+    - rust-dua-cli-debuginfo
+    - rust-dua-cli-debugsource
+  visiblename: rust-dua-cli
+  version: 2.30.1
+  origversion: 2.30.1-3.fc41
+  status: outdated
   summary: Tool to conveniently learn about the disk usage of directories
   licenses:
     - MIT
@@ -719,6 +749,32 @@
   categories:
     - Unspecified
 - repo: fedora_44
+  subrepo: updates
+  srcname: rust-dua-cli
+  binnames:
+    - dua-cli
+    - rust-dua-cli-devel
+    - rust-dua-cli+default-devel
+    - rust-dua-cli+crossterm-devel
+    - rust-dua-cli+open-devel
+    - rust-dua-cli+trash-devel
+    - rust-dua-cli+trash-move-devel
+    - rust-dua-cli+tui-devel
+    - rust-dua-cli+tui-crossplatform-devel
+    - rust-dua-cli+unicode-segmentation-devel
+    - rust-dua-cli+unicode-width-devel
+    - rust-dua-cli-debuginfo
+    - rust-dua-cli-debugsource
+  visiblename: rust-dua-cli
+  version: 2.38.1
+  origversion: 2.38.1-3.fc44
+  status: outdated
+  summary: Tool to conveniently learn about the disk usage of directories
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
   subrepo: release
   srcname: rust-dua-cli
   binnames:
@@ -745,7 +801,17 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: msys2_ucrt64
+  srcname: mingw-w64-dua-cli
+  binname: mingw-w64-ucrt-x86_64-dua-cli
+  visiblename: mingw-w64-ucrt-x86_64-dua-cli
+  version: 3.2.0
+  origversion: 3.2.0-1
+  status: newest
+  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
+  licenses:
+    - spdx:MIT
+- repo: fedora_45
   subrepo: updates
   srcname: rust-dua-cli
   binnames:
@@ -764,7 +830,7 @@
     - rust-dua-cli-debugsource
   visiblename: rust-dua-cli
   version: 2.38.1
-  origversion: 2.38.1-3.fc44
+  origversion: 2.38.1-3.fc45
   status: outdated
   summary: Tool to conveniently learn about the disk usage of directories
   licenses:
@@ -797,44 +863,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_45
-  subrepo: updates
-  srcname: rust-dua-cli
-  binnames:
-    - dua-cli
-    - rust-dua-cli-devel
-    - rust-dua-cli+default-devel
-    - rust-dua-cli+crossterm-devel
-    - rust-dua-cli+open-devel
-    - rust-dua-cli+trash-devel
-    - rust-dua-cli+trash-move-devel
-    - rust-dua-cli+tui-devel
-    - rust-dua-cli+tui-crossplatform-devel
-    - rust-dua-cli+unicode-segmentation-devel
-    - rust-dua-cli+unicode-width-devel
-    - rust-dua-cli-debuginfo
-    - rust-dua-cli-debugsource
-  visiblename: rust-dua-cli
-  version: 2.38.1
-  origversion: 2.38.1-3.fc45
-  status: outdated
-  summary: Tool to conveniently learn about the disk usage of directories
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: nix_stable_25_11
-  srcname: dua
-  visiblename: dua
-  version: 2.32.2
-  origversion: null
-  status: outdated
-  summary: Tool to conveniently learn about the disk usage of directories
-  maintainers:
-    - killercup@gmail.com
-    - defelo@github
-  licenses:
-    - MIT
 - repo: fedora_rawhide
   subrepo: development
   srcname: rust-dua-cli
@@ -1044,59 +1072,6 @@
   summary: A tool to conveniently learn about the disk usage of directories, fast!
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: dua-cli
-  binname: dua-cli
-  visiblename: dua-cli
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: newest
-  summary: A tool to conveniently learn about the disk usage of directories, fast!
-  licenses:
-    - MIT
-- repo: msys2_clang64
-  srcname: mingw-w64-dua-cli
-  binname: mingw-w64-clang-x86_64-dua-cli
-  visiblename: mingw-w64-clang-x86_64-dua-cli
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: newest
-  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: msys2_clangarm64
-  srcname: mingw-w64-dua-cli
-  binname: mingw-w64-clang-aarch64-dua-cli
-  visiblename: mingw-w64-clang-aarch64-dua-cli
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: newest
-  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: msys2_ucrt64
-  srcname: mingw-w64-dua-cli
-  binname: mingw-w64-ucrt-x86_64-dua-cli
-  visiblename: mingw-w64-ucrt-x86_64-dua-cli
-  version: 3.2.0
-  origversion: 3.2.0-1
-  status: newest
-  summary: View disk space usage and delete unwanted data, fast (mingw-w64)
-  licenses:
-    - spdx:MIT
-- repo: nix_stable_24_05
-  srcname: dua
-  visiblename: dua
-  version: 2.29.0
-  origversion: null
-  status: outdated
-  summary: A tool to conveniently learn about the disk usage of directories
-  maintainers:
-    - figsoda@pm.me
-    - killercup@gmail.com
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: dua
   visiblename: dua
@@ -1107,6 +1082,31 @@
   maintainers:
     - figsoda@pm.me
     - killercup@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: dua
+  visiblename: dua
+  version: 2.32.0
+  origversion: null
+  status: outdated
+  summary: Tool to conveniently learn about the disk usage of directories
+  maintainers:
+    - figsoda@pm.me
+    - killercup@gmail.com
+    - defelo@github
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: dua
+  visiblename: dua
+  version: 2.32.2
+  origversion: null
+  status: outdated
+  summary: Tool to conveniently learn about the disk usage of directories
+  maintainers:
+    - killercup@gmail.com
+    - defelo@github
   licenses:
     - MIT
 - repo: termux
