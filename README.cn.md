@@ -48,22 +48,22 @@ x install dua-cli
 
 ## 流行度
 
-- **Star**: 6,610 · **Fork**: 206 · **开放 issue**: 194 · **贡献者**: 82
+- **Star**: 6,616 · **Fork**: 207 · **开放 issue**: 194 · **贡献者**: 82
 
 ## 累计统计
 
-- **发布数**: 130 · **已合并 PR**: 207 · **开放 PR**: 5 · **已关闭 issue**: 194 · **开放 issue**: 0 · **提交数**: 1417
+- **发布数**: 130 · **已合并 PR**: 207 · **开放 PR**: 6 · **已关闭 issue**: 194 · **开放 issue**: 0 · **提交数**: 1417
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 3 | 13 | 4 | 4 | 0 | 37 |
-| last60d | 2026-10-28 | 9 | 24 | 5 | 9 | 0 | 64 |
-| 90d | 2026-09-28 | 14 | 32 | 5 | 15 | 0 | 84 |
-| last180d | 2026-06-30 | 35 | 83 | 5 | 22 | 0 | 215 |
-| 360d | 2026-01-01 | 41 | 99 | 5 | 36 | 0 | 255 |
-| last720d | 2025-01-06 | 47 | 110 | 5 | 51 | 0 | 399 |
+| 30d | 2026-11-28 | 3 | 12 | 5 | 4 | 0 | 26 |
+| last60d | 2026-10-29 | 9 | 24 | 6 | 9 | 0 | 50 |
+| 90d | 2026-09-29 | 14 | 29 | 6 | 12 | 0 | 78 |
+| last180d | 2026-07-01 | 35 | 83 | 6 | 22 | 0 | 215 |
+| 360d | 2026-01-02 | 41 | 99 | 6 | 36 | 0 | 251 |
+| last720d | 2025-01-07 | 47 | 110 | 6 | 51 | 0 | 399 |
 
 ## Release 资产
 
@@ -79,6 +79,20 @@ x install dua-cli
 | [dua-v3.2.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
 | [dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/dua-cli) 上共有 **89** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**59** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.34.0` | ⚠️ outdated |
+| Arch | `3.2.0` | ✅ latest |
+| Homebrew | `3.2.0` | ✅ latest |
+| Fedora rawhide | `2.38.1` | ⚠️ outdated |
+| Nix unstable | `3.2.0` | ✅ latest |
+| Void | `3.1.1` | ⚠️ outdated |
+| Alpine edge | `3.0.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dua-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +102,4 @@ dua-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:10:51Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:05:57Z._
