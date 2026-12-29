@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 6,616 · **Forks**: 207 · **Open issues**: 194 · **Contributors**: 82
+- **Stars**: 6,621 · **Forks**: 207 · **Open issues**: 194 · **Contributors**: 82
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 12 | 5 | 4 | 0 | 26 |
-| last60d | 2026-10-29 | 9 | 24 | 6 | 9 | 0 | 50 |
-| 90d | 2026-09-29 | 14 | 29 | 6 | 12 | 0 | 78 |
-| last180d | 2026-07-01 | 35 | 83 | 6 | 22 | 0 | 215 |
-| 360d | 2026-01-02 | 41 | 99 | 6 | 36 | 0 | 251 |
-| last720d | 2025-01-07 | 47 | 110 | 6 | 51 | 0 | 399 |
+| 30d | 2026-11-29 | 3 | 12 | 5 | 4 | 0 | 26 |
+| last60d | 2026-10-30 | 9 | 23 | 6 | 9 | 0 | 50 |
+| 90d | 2026-09-30 | 14 | 29 | 6 | 12 | 0 | 78 |
+| last180d | 2026-07-02 | 35 | 83 | 6 | 22 | 0 | 215 |
+| 360d | 2026-01-03 | 41 | 99 | 6 | 36 | 0 | 251 |
+| last720d | 2025-01-08 | 47 | 110 | 6 | 51 | 0 | 399 |
 
 ## Release assets
 
@@ -79,20 +79,6 @@ Lowest-scoring checks:
 | [dua-v3.2.0-x86_64-pc-windows-msvc.zip](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-pc-windows-msvc.zip) | 2.1 MiB | `native/win/x64` |
 | [dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Byron/dua-cli/releases/download/v3.2.0/dua-v3.2.0-x86_64-unknown-linux-musl.tar.gz) | 2.4 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **89** distros on [repology.org](https://repology.org/project/dua-cli). **21** are ✅ on the latest upstream release, **59** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.34.0` | ⚠️ outdated |
-| Arch | `3.2.0` | ✅ latest |
-| Homebrew | `3.2.0` | ✅ latest |
-| Fedora rawhide | `2.38.1` | ⚠️ outdated |
-| Nix unstable | `3.2.0` | ✅ latest |
-| Void | `3.1.1` | ⚠️ outdated |
-| Alpine edge | `3.0.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dua-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -102,4 +88,4 @@ Install metadata for dua-cli lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:05:56Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:31:04Z._
